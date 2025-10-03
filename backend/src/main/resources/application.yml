@@ -1,0 +1,17 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/coopvote
+    username: coop
+    password: cooppass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+spring:
+  rabbitmq:
+    host: rabbitmq
+    port: 5672
+    username: guest
+    password: guest
